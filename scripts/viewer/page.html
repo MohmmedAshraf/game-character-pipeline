@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Character Pipeline</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #d9d5cc; font: 500 14px/1 system-ui, sans-serif; color: #26231f; }
+  canvas { position: fixed; inset: 0; touch-action: none; cursor: grab; }
+  nav { position: fixed; display: flex; gap: 6px; max-width: calc(100vw - 32px); overflow-x: auto; scrollbar-width: none; }
+  #clips { left: 16px; top: 16px; }
+  #views { left: 16px; bottom: 16px; }
+  button { font: inherit; color: inherit; background: #ffffff70; border: 0; border-radius: 6px; padding: 10px 14px; cursor: pointer; white-space: nowrap; }
+  button:hover { background: #ffffffb0; }
+  button[aria-pressed=true] { background: #8f3425; color: #fff; }
+  button:focus-visible { outline: 2px solid #8f3425; outline-offset: -2px; }
+  output { position: fixed; left: 20px; bottom: 68px; }
+  #gauges { position: fixed; right: 16px; top: 68px; width: 288px; max-height: calc(100vh - 140px); overflow: auto; padding: 14px 16px; background: #211f1cf2; color: #efe9e0; border-radius: 6px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  #gauges[hidden] { display: none; }
+  #gauges canvas { position: static; width: 100%; height: 48px; display: block; cursor: default; }
+  #gauges table { width: 100%; border-collapse: collapse; }
+  #gauges td { padding: 5px 0; text-align: right; white-space: nowrap; }
+  #gauges td:first-child { text-align: left; }
+  #gauges .head td { padding-top: 14px; color: #bdb3a5; border-bottom: 1px solid #fff2; }
+  #gauges .over td:nth-child(2) { color: #ff8d70; font-weight: 700; }
+  .shot nav { display: none; }
+</style>
+<body>
+<nav id="clips" aria-label="Animations"></nav>
+<nav id="views" aria-label="View"></nav>
+<aside id="gauges" aria-label="Performance" hidden></aside>
+<output id="bone"></output>
+<!--SCRIPT-->
+</body>
+</html>
